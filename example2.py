@@ -10,7 +10,7 @@ b = np.ones((2, 3))
 c = np.empty((2, 2))
 
 # Array with a specific value
-d = np.full((2, 3), 7)
+d = np.full((4, 4), 7)
 
 # Identity matrix
 e = np.eye(3)
